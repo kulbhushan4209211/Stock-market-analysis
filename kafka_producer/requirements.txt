@@ -1,0 +1,4 @@
+kafka-python-ng
+finnhub-python
+requests
+boto3

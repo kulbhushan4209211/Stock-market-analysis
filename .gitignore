@@ -1,0 +1,8 @@
+# Ignore environment credential files
+.env
+*.env
+
+# Ignore local IDE configurations
+.vscode/
+__pycache__/
+.pytest_cache/
